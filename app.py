@@ -65,7 +65,7 @@ examples = [
     ['images/example_03.jpg']
 ]
 
-demo = gr.Interface(
+app = gr.Interface(
     fn=sudoku_solver,
     inputs=['image'],
     outputs=['image', 'text'],
@@ -73,4 +73,4 @@ demo = gr.Interface(
     examples=examples
 )
 
-demo.launch()
+app.launch()
