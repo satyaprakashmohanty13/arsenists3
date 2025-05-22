@@ -62,7 +62,9 @@ def sudoku_solver(sudoku_image: str):
 examples = [
     ['images/example_01.jpg'],
     ['images/example_02.jpg'],
-    ['images/example_03.jpg']
+    ['images/example_03.jpg'],
+    ['images/example_04.jpg'],
+    ['images/example_05.jpg']
 ]
 
 app = gr.Interface(
