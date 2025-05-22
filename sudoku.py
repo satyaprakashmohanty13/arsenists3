@@ -1,36 +1,5 @@
 import numpy as np
 import cv2
-import matplotlib.pyplot as plt
-
-def imshow(image: np.ndarray, size: tuple[int,int]):
-    plt.figure(figsize=size)
-    if len(image.shape) > 2:
-        plt.imshow(cv2.cvtColor(image, cv2.COLOR_BGR2RGB))
-    else:
-        plt.imshow(image, cmap='gray')
-    plt.axis(False)
-    plt.show()
-
-def demonstrate(*images, titles: list, size: tuple[int,int]):
-    fig = plt.figure(figsize=size)
-    for i, image in enumerate(images):
-        plt.subplot(1, len(images), i+1)
-        if titles:
-            plt.title(titles[i])
-        plt.imshow(cv2.cvtColor(image, cv2.COLOR_BGR2RGB))
-        plt.axis(False)
-    plt.show()
-
-def draw_cells(cells: np.ndarray, size: tuple[int,int]):
-    i = 1
-    fig = plt.figure(figsize=size)
-    for row in range(9):
-        for col in range(9):
-            fig.add_subplot(9, 9, i)
-            plt.imshow(cells[row, col], cmap='gray')
-            plt.axis(False);
-            i += 1
-    plt.show()
 
 def sort_points_clockwise(points: np.ndarray) -> np.ndarray:
     # Function to calculate the angle of a point with respect to the centroid
