@@ -69,7 +69,7 @@ app = gr.Interface(
     fn=sudoku_solver,
     inputs=['image'],
     outputs=['image', 'text'],
-    title='Sudoku Solver',
+    title='\U0001F439 Sudoku Solver \U0001F439',
     examples=examples
 )
 
