@@ -42,7 +42,7 @@ def recognize_digits_onnx(grid_image: np.ndarray, onnx_model_path: str) -> np.nd
     return arr
 
 def sudoku_solver(sudoku_image: str):
-    sudoku_grid = sudoku.extract_grid(sudoku_image, size=9*67)
+    sudoku_grid = sudoku.extract_grid(sudoku_image, size=9*50)
     if sudoku_grid is not None:
         puzzle = recognize_digits_onnx(sudoku_grid, 'digits.onnx')
         puzzle_copy = puzzle.copy()
